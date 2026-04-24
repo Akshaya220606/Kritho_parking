@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "ParkSmart AI",
+    "slug": "parksmart-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}

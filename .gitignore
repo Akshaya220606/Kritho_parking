@@ -1,0 +1,17 @@
+node_modules/
+**/node_modules/
+
+.expo/
+**/.expo/
+.expo-shared/
+**/.expo-shared/
+
+.codex-logs/
+*.log
+
+frontend/.expo-export-test/
+frontend/.expo-export-fontfix/
+frontend/.expo-export-blankfix/
+
+.DS_Store
+Thumbs.db
